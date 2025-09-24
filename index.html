@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO & Metadatos Esenciales -->
+    <title>Lic. Eva Duarte — Psicóloga | Terapia para adultos y adolescentes (Online y presencial)</title>
+    <meta name="description" content="Acompañamiento psicológico individual para adultos y adolescentes. Sesiones online y presenciales en CABA. Un espacio seguro para tu bienestar emocional.">
+    <link rel="canonical" href="https://www.evaduartepsi.com/"> <!-- EDITAR: URL final del sitio -->
+
+    <!-- Open Graph (para redes sociales como Facebook, LinkedIn) -->
+    <meta property="og:title" content="Lic. Eva Duarte — Psicóloga | Terapia Online y Presencial">
+    <meta property="og:description" content="Acompañamiento psicológico para adultos y adolescentes. Terapia personalizada para gestionar ansiedad, límites, relaciones y transiciones.">
+    <meta property="og:image" content="https://placehold.co/1200x630/F6F4ED/111827?text=Lic.+Eva+Duarte"> <!-- EDITAR: URL de una imagen representativa (1200x630px) -->
+    <meta property="og:url" content="https://www.evaduartepsi.com/"> <!-- EDITAR: URL final del sitio -->
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lic. Eva Duarte — Psicóloga | Terapia Online y Presencial">
+    <meta name="twitter:description" content="Acompañamiento psicológico para adultos y adolescentes en CABA y online.">
+    <meta name="twitter:image" content="https://placehold.co/1200x630/F6F4ED/111827?text=Lic.+Eva+Duarte"> <!-- EDITAR: Misma imagen que og:image -->
+
+    <!-- Preconnect a Google Fonts para mejorar la performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- JSON-LD (Datos Estructurados para SEO) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Consultorio Psicológico Lic. Eva Duarte",
+      "image": "https://placehold.co/1200x630/F6F4ED/111827?text=Lic.+Eva+Duarte",
+      "@id": "",
+      "url": "https://www.evaduartepsi.com/",
+      "telephone": "+5491155699640",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Caseros 1030",
+        "addressLocality": "Buenos Aires",
+        "postalCode": "C1152AAN",
+        "addressCountry": "AR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -34.6284,
+        "longitude": -58.3725
+      },
+      "provider": {
+        "@type": "Person",
+        "name": "Lic. Eva Duarte",
+        "jobTitle": "Psicóloga",
+        "alumniOf": "Universidad de Buenos Aires (UBA)",
+        "knowsAbout": ["Terapia Individual", "Psicología de Adolescentes", "Manejo de Ansiedad", "Terapia Cognitivo-Conductual"]
+      }
+    }
+    </script>
+
+    <style>
+      /* --- Variables CSS y Reseteo Básico --- */
+      :root {
+        --bg: #F6F4ED;
+        --peach: #F6C9B7;
+        --mint: #DFF3F0;
+        --lavender: #ECE8F8;
+        --text: #111827;
+        --muted: #6B6B6B;
+        --radius: 12px;
+        --glass: rgba(255, 255, 255, 0.6);
+        --font-serif: 'Cormorant Garamond', serif;
+        --font-sans: 'Inter', sans-serif;
+        --shadow-sm: 0 4px 6px -1px rgb(0 0 0 / 0.07), 0 2px 4px -2px rgb(0 0 0 / 0.07);
+        --shadow-md: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.08);
+      }
+
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html { scroll-behavior: smooth; }
+      body {
+        font-family: var(--font-sans);
+        background-color: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        font-size: 16px;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { max-width: 100%; display: block; }
+      h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; line-height: 1.2; }
+      h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); }
+      h2 { font-size: clamp(2rem, 5vw, 3rem); text-align: center; margin-bottom: 2rem; }
+      a { color: var(--text); text-decoration: none; }
+
+      /* --- Utilidades y Contenedores --- */
+      .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+      .section { padding: 5rem 0; }
+      .skip-link {
+        position: absolute;
+        top: -40px;
+        left: 0;
+        background: var(--peach);
+        color: white;
+        padding: 8px;
+        z-index: 100;
+        transition: top 0.3s;
+      }
+      .skip-link:focus { top: 0; }
+
+      /* --- Botones --- */
+      .btn {
+        display: inline-block;
+        padding: 0.8rem 1.8rem;
+        border-radius: var(--radius);
+        font-weight: 500;
+        border: 2px solid transparent;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        cursor: pointer;
+      }
+      .btn:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+      .btn:focus-visible { outline: 3px solid var(--peach); outline-offset: 2px; }
+      .btn-primary { background-color: var(--peach); color: var(--text); }
+      .btn-secondary { border-color: var(--peach); color: var(--text); }
+
+      /* --- Header --- */
+      .main-header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        padding: 1.5rem 0;
+        transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      }
+      .main-header.scrolled {
+        background-color: var(--glass);
+        backdrop-filter: blur(8px);
+        box-shadow: var(--shadow-sm);
+      }
+      .main-header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .brand { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 600; }
+      .main-nav ul { display: flex; list-style: none; gap: 2rem; }
+      .main-nav a {
+        position: relative;
+        padding-bottom: 0.25rem;
+        font-size: 0.95rem;
+      }
+      .main-nav a::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: var(--peach);
+        transform: scaleX(0);
+        transform-origin: right;
+        transition: transform 0.3s ease-in-out;
+      }
+      .main-nav a:hover::after { transform: scaleX(1); transform-origin: left; }
+      .nav-toggle { display: none; } /* Para futura implementación móvil */
+
+      /* --- Hero Section --- */
+      .hero {
+        padding-top: 4rem;
+        padding-bottom: 6rem;
+        background: linear-gradient(170deg, var(--bg) 70%, var(--lavender) 100%);
+        text-align: center;
+      }
+      .hero .container {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        gap: 2rem;
+      }
+      .hero-text h1 { margin-bottom: 1rem; }
+      .hero-text p { font-size: 1.125rem; color: var(--muted); max-width: 55ch; margin: 1rem auto 2rem; }
+      .hero-actions { display: flex; gap: 1rem; justify-content: center; }
+
+      /* --- Sobre Mí --- */
+      .about-me .container {
+        display: flex;
+        align-items: center;
+        gap: 3rem;
+        max-width: 900px;
+      }
+      .about-me-img {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        object-fit: cover;
+        flex-shrink: 0;
+      }
+      .about-me-text h3 { font-family: var(--font-sans); font-weight: 500; font-size: 1.2rem; }
+      .about-me-text .credentials { font-weight: 700; display: block; margin-top: 0.5rem; }
+      .about-me-text p { color: var(--muted); margin-top: 1rem; }
+
+      /* --- Servicios --- */
+      #services { background-color: #fff; }
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+      }
+      .service-card {
+        background-color: var(--bg);
+        padding: 2.5rem;
+        border-radius: var(--radius);
+        text-align: center;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .service-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-md); }
+      .service-card svg { margin: 0 auto 1.5rem; color: var(--peach); }
+      .service-card h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+      .service-card p { font-size: 0.95rem; color: var(--muted); }
+
+      /* --- Beneficios --- */
+      .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        text-align: center;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .benefit-item svg { margin-bottom: 1rem; }
+      .benefit-item h3 { font-size: 1.2rem; font-family: var(--font-sans); font-weight: 700; }
+
+      /* --- Sección Gemini Calma --- */
+      #gemini-calm {
+        background-color: #fff;
+      }
+      .gemini-calm-wrapper {
+        max-width: 650px;
+        margin: 0 auto;
+        text-align: center;
+        background-color: var(--bg);
+        padding: 3rem 2rem;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow-sm);
+      }
+      .gemini-calm-wrapper p {
+        color: var(--muted);
+        margin-bottom: 2rem;
+      }
+      .thought-result-container {
+        margin-top: 2rem;
+        padding: 1.5rem;
+        min-height: 100px;
+        border-radius: var(--radius);
+        border: 1px solid #ddd;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-style: italic;
+        color: var(--muted);
+        font-size: 1.1rem;
+        transition: background-color 0.3s;
+      }
+      .thought-result-container p {
+        margin: 0;
+      }
+      .loader {
+        border: 4px solid #f3f3f3;
+        border-radius: 50%;
+        border-top: 4px solid var(--peach);
+        width: 40px;
+        height: 40px;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      
+      /* --- Testimonios --- */
+      #testimonials { background-color: var(--mint); }
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+      }
+      .testimonial-card {
+        background-color: #fff;
+        padding: 2rem;
+        border-radius: var(--radius);
+        border-left: 5px solid var(--peach);
+      }
+      .testimonial-card p { font-style: italic; color: var(--muted); }
+      .testimonial-card footer {
+        margin-top: 1rem;
+        font-weight: 700;
+        text-align: right;
+      }
+      
+      /* --- FAQ --- */
+      .faq-container { max-width: 750px; margin: 0 auto; }
+      .faq-item {
+        border-bottom: 1px solid #ddd;
+        padding: 1.2rem 0;
+      }
+      .faq-item summary {
+        font-weight: 500;
+        cursor: pointer;
+        list-style: none; /* Oculta el marcador por defecto */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .faq-item summary::-webkit-details-marker { display: none; }
+      .faq-item summary::after {
+        content: '+';
+        font-size: 1.5rem;
+        transition: transform 0.2s;
+      }
+      .faq-item[open] summary::after { transform: rotate(45deg); }
+      .faq-item div { padding: 1rem 0 0; color: var(--muted); }
+
+      /* --- Contacto --- */
+      #contact { background-color: var(--lavender); }
+      .contact-wrapper {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        text-align: center;
+      }
+      .contact-info p { margin-bottom: 1.5rem; }
+      .contact-buttons { 
+        display: flex; 
+        flex-direction: row; 
+        gap: 1rem; 
+        justify-content: center; 
+        flex-wrap: wrap;
+      }
+
+      /* --- Footer --- */
+      .main-footer { background-color: var(--text); color: #fff; padding: 3rem 0; text-align: center; }
+      .main-footer .container {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+      .footer-links a, .social-links a { color: var(--bg); margin: 0 0.5rem; }
+      .social-links svg { width: 24px; height: 24px; }
+      .copyright { font-size: 0.9rem; color: var(--muted); }
+
+      /* --- Botones Flotantes --- */
+      .floating-socials {
+        position: fixed;
+        bottom: 1.5rem;
+        right: 1.5rem;
+        z-index: 20;
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      .floating-socials a {
+        display: grid;
+        place-items: center;
+        width: 50px;
+        height: 50px;
+        background-color: var(--peach);
+        color: var(--text);
+        border-radius: 50%;
+        box-shadow: var(--shadow-md);
+        transition: transform 0.2s ease;
+      }
+      .floating-socials a:hover {
+        transform: scale(1.1);
+      }
+      .floating-socials svg {
+        width: 26px;
+        height: 26px;
+      }
+
+      /* --- Animaciones de Scroll --- */
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 0.8s ease, transform 0.8s ease;
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .reveal, .btn:hover, .service-card:hover { transition: none; transform: none; }
+      }
+
+      /* --- Media Queries para Responsividad --- */
+      @media (max-width: 992px) {
+        .main-header .btn { display: none; }
+      }
+      @media (max-width: 768px) {
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; }
+        .section { padding: 3.5rem 0; }
+        .main-nav { 
+          position: fixed;
+          top: 0;
+          right: 0;
+          width: 100%;
+          height: 100vh;
+          background-color: var(--bg);
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap: 2rem;
+          transform: translateX(100%);
+          transition: transform 0.3s ease-in-out;
+          z-index: 20;
+        }
+        .main-nav.is-open {
+          transform: translateX(0);
+        }
+        .main-nav ul {
+            flex-direction: column;
+            text-align: center;
+        }
+        .main-nav a {
+            font-size: 1.5rem;
+        }
+        .nav-toggle { 
+          display: block; 
+          background: none;
+          border: none;
+          cursor: pointer;
+          z-index: 30;
+          width: 24px;
+          height: 24px;
+        }
+        body.nav-open {
+            overflow: hidden;
+        }
+        .hero .container { grid-template-columns: 1fr; text-align: center; }
+        .hero-text p { margin: 1rem auto 2rem; }
+        .hero-actions { justify-content: center; }
+        .hero-image { margin-top: 2rem; }
+        .hero-image img { width: 300px; height: 300px; }
+        .about-me .container { flex-direction: column; text-align: center; }
+        .benefits-grid, .testimonials-grid { grid-template-columns: 1fr; }
+        .testimonials-grid { gap: 1rem; }
+      }
+
+      /* --- Preloader --- */
+      #preloader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: var(--bg);
+        z-index: 1000;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: opacity 0.75s ease;
+        opacity: 1;
+      }
+      #preloader.loaded {
+        opacity: 0;
+        pointer-events: none; /* Permite hacer clic a través de él durante la transición */
+      }
+      .preloader-content {
+        text-align: center;
+      }
+      .preloader-brand {
+        font-family: var(--font-serif);
+        font-size: clamp(1.5rem, 4vw, 2rem);
+        margin-bottom: 1.25rem;
+        color: var(--text);
+      }
+      .loader-bar-container {
+        width: 220px;
+        height: 4px;
+        background-color: rgba(0,0,0,0.08);
+        border-radius: 2px;
+        overflow: hidden;
+      }
+      .loader-bar {
+        width: 100%;
+        height: 100%;
+        background-color: var(--peach);
+        transform-origin: left;
+        transform: scaleX(0);
+        animation: loading-animation 1.5s ease-in-out forwards;
+      }
+      @keyframes loading-animation {
+        from { transform: scaleX(0); }
+        to   { transform: scaleX(1); }
+      }
+    </style>
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+      <div class="preloader-content">
+        <div class="preloader-brand">Lic. Eva Duarte</div>
+        <div class="loader-bar-container">
+          <div class="loader-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- Al desplegar, conectar form action a un servicio como Formspree o un backend. -->
+    <!-- Reemplazar placeholders como números de teléfono, links y URLs de imágenes. -->
+
+    <header class="main-header" id="main-header">
+        <div class="container">
+            <a href="#" class="brand">Lic. Eva Duarte</a>
+            <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#about-me">Sobre mí</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#faq">Preguntas</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn-primary">Reservar</a>
+            <button class="nav-toggle" aria-label="Abrir menú" aria-controls="main-nav" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- SECCIÓN HERO -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-text reveal">
+                    <h1>Acompañamiento psicológico claro y cercano.</h1>
+                    <p>Sesiones online y presenciales para adultos y adolescentes. Terapia personalizada para gestionar ansiedad, límites, relaciones y transiciones vitales.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Reservar primera consulta</a>
+                        <a href="#services" class="btn btn-secondary">Conocer servicios</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SOBRE MÍ -->
+        <section id="about-me" class="section about-me">
+            <div class="container reveal">
+                <img src="https://placehold.co/240x240/DFF3F0/111827?text=Perfil" 
+                     alt="Lic. Eva Duarte en un entorno profesional." 
+                     class="about-me-img" loading="lazy" width="200" height="200">
+                <div class="about-me-text">
+                    <h3>Hola, soy Eva.</h3>
+                    <p>Soy Lic. Eva Duarte, y acompaño a adultos y adolescentes a encontrar claridad y bienestar en sus vidas. Mi enfoque es empático, confidencial y basado en evidencia, creando un espacio seguro para tu proceso.</p>
+                    <strong class="credentials">Psicóloga, UBA — M.N. 51757</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SERVICIOS -->
+        <section id="services" class="section">
+            <div class="container">
+                <h2 class="reveal">Modalidades de Terapia</h2>
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" viewBox="0 0 16 16"><path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z"/></svg>
+                        <h3>Terapia Individual</h3>
+                        <p>Un espacio de exploración y herramientas prácticas para el malestar emocional y el autoconocimiento.</p>
+                    </div>
+                    <div class="service-card reveal" style="transition-delay: 0.2s;">
+                         <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" viewBox="0 0 16 16"><path d="M12 1a1 1 0 0 1 1 1v10.755S12 11 8 11s-5 1.755-5 1.755V2a1 1 0 0 1 1-1zM4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/><path d="M8 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/></svg>
+                        <h3>Acompañamiento Adolescentes</h3>
+                        <p>Un lugar seguro y de confianza para transitar los desafíos, conflictos y cambios propios de esta etapa vital.</p>
+                    </div>
+                    <div class="service-card reveal" style="transition-delay: 0.4s;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" viewBox="0 0 16 16"><path d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z"/></svg>
+                        <h3>Manejo de Ansiedad y Estrés</h3>
+                        <p>Desarrollo de estrategias concretas y personalizadas para regular la ansiedad y gestionar el estrés del día a día.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN GEMINI CALMA -->
+        <section id="gemini-calm" class="section">
+            <div class="container reveal">
+                <h2>Tu Momento de Calma</h2>
+                <div class="gemini-calm-wrapper">
+                    <p>Presioná el botón para recibir un pensamiento que te ayude a encontrar un momento de paz en tu día.</p>
+                    <button id="generate-thought-btn" class="btn btn-secondary">Generar pensamiento</button>
+                    <div id="thought-result" class="thought-result-container">
+                       <p>Aquí aparecerá una frase para vos.</p>
+                       <div class="loader" style="display: none;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN TESTIMONIOS -->
+        <section id="testimonials" class="section">
+            <div class="container">
+                <h2 class="reveal">Qué dicen mis pacientes</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card reveal">
+                        <p>“Encontré un espacio para entenderme sin juicios. Me sentí escuchado y obtuve herramientas prácticas para mi día a día.”</p>
+                        <footer>— María, 32 años</footer>
+                    </div>
+                    <div class="testimonial-card reveal" style="transition-delay: 0.2s;">
+                        <p>“Las sesiones me ayudaron a establecer límites claros sin sentir culpa. Un antes y un después en mis relaciones.”</p>
+                        <footer>— Lucas, 26 años</footer>
+                    </div>
+                    <div class="testimonial-card reveal" style="transition-delay: 0.4s;">
+                        <p>“Eva es una profesional cálida y dedicada. Su acompañamiento fue clave para atravesar una etapa difícil.”</p>
+                        <footer>— Sofía, 41 años</footer>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN FAQ -->
+        <section id="faq" class="section">
+            <div class="container">
+                <h2 class="reveal">Preguntas Frecuentes</h2>
+                <div class="faq-container reveal">
+                    <details class="faq-item">
+                        <summary>¿Cuánto dura una sesión?</summary>
+                        <div><p>Cada sesión individual tiene una duración aproximada de 50 minutos.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿Cómo puedo reservar una primera consulta?</summary>
+                        <div><p>Puedes hacerlo a través del formulario de contacto en esta página, o enviándome un mensaje directo por WhatsApp. Responderé a la brevedad para coordinar.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿Cuáles son las tarifas?</summary>
+                        <div><p>Te invito a consultarme directamente para informarte sobre los honorarios vigentes y las modalidades de pago disponibles.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿Cómo funciona la modalidad online?</summary>
+                        <div><p>Las sesiones online se realizan a través de una plataforma de videollamada segura y confidencial. Solo necesitas un dispositivo con conexión a internet y un espacio privado.</p></div>
+                    </details>
+                     <details class="faq-item">
+                        <summary>¿Qué pasa si necesito cancelar una sesión?</summary>
+                        <div><p>Las cancelaciones o reprogramaciones se deben realizar con al menos 24 horas de antelación para evitar que la sesión sea cobrada.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿Mi información es confidencial?</summary>
+                        <div><p>Absolutamente. Todo lo que se habla en terapia está protegido por el secreto profesional, garantizando un entorno de total confianza y seguridad.</p></div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contact" class="section">
+            <div class="container reveal">
+                <h2>Reservá tu primera consulta</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Iniciá tu proceso</h3>
+                        <p>El primer paso es el más importante. Escribime para coordinar una primera entrevista y conversar sobre lo que necesitás. Estoy aquí para acompañarte.</p>
+                        <address style="font-style: normal;">
+                            <p><strong>Consultorio:</strong> Av. Caseros 1030, Buenos Aires</p>
+                            <p><a href="https://maps.app.goo.gl/example" target="_blank" rel="noopener noreferrer">Ver en Google Maps</a></p>
+                        </address>
+                        <div class="contact-buttons">
+                            <a href="https://wa.me/5491155699640" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Contactar por WhatsApp</a>
+                            <a href="https://www.instagram.com/lic.evaduarte" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Contactar por Instagram</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-info">
+                <p>Lic. Eva Duarte (Psicóloga UBA — M.N. 51757)</p>
+                <p>Av. Caseros 1030, Buenos Aires · +54 9 11 5569 9640</p>
+            </div>
+            <div class="social-links">
+                <!-- EDITAR: Links a redes sociales -->
+                <a href="https://www.instagram.com/lic.evaduarte" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.444.01 10.172 0 8 0m0 2.88c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.598.92c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598c-.28-.28-.453-.546-.598-.92-.11-.281-.24-.705-.275-1.485C2.009 10.389 2 10.136 2 8s.009-2.389.047-3.233c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.843-.039 1.096-.047 3.232-.047M8 4.938a3.062 3.062 0 1 0 0 6.125 3.062 3.062 0 0 0 0-6.125m0 5.125a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125m4.965-6.23a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0"/></svg>
+                </a>
+            </div>
+            <div class="footer-links">
+                <!-- EDITAR: Links a páginas legales -->
+                <a href="#">Aviso legal</a> · <a href="#">Política de privacidad</a>
+            </div>
+            <div class="copyright">
+                <p>&copy; <span id="year"></span> Lic. Eva Duarte. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Botones Flotantes -->
+    <div class="floating-socials">
+        <a href="https://wa.me/5491155699640" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+        </a>
+        <a href="https://www.instagram.com/lic.evaduarte" target="_blank" rel="noopener noreferrer" aria-label="Contactar por Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.444.01 10.172 0 8 0m0 2.88c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.598.92c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598c-.28-.28-.453-.546-.598-.92-.11-.281-.24-.705-.275-1.485C2.009 10.389 2 10.136 2 8s.009-2.389.047-3.233c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.843-.039 1.096-.047 3.232-.047M8 4.938a3.062 3.062 0 1 0 0 6.125 3.062 3.062 0 0 0 0-6.125m0 5.125a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125m4.965-6.23a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0"/></svg>
+        </a>
+    </div>
+
+    <script>
+      // --- Script para interacciones dinámicas ---
+
+      // --- Preloader ---
+      const preloader = document.getElementById('preloader');
+      window.addEventListener('load', () => {
+        setTimeout(() => {
+          if (preloader) {
+            preloader.classList.add('loaded');
+            // Opcional: remover el preloader del DOM después de la transición
+            preloader.addEventListener('transitionend', () => {
+              preloader.style.display = 'none';
+            });
+          }
+        }, 500); // Asegura que la animación se vea por al menos 0.5s
+      });
+
+      document.addEventListener('DOMContentLoaded', () => {
+        
+        // --- Sticky Header ---
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+          if (window.scrollY > 50) {
+            header.classList.add('scrolled');
+          } else {
+            header.classList.remove('scrolled');
+          }
+        });
+
+        // --- Mobile Navigation ---
+        const navToggle = document.querySelector('.nav-toggle');
+        const mainNav = document.getElementById('main-nav');
+        const navLinks = mainNav.querySelectorAll('a');
+
+        if (navToggle && mainNav) {
+            navToggle.addEventListener('click', () => {
+                mainNav.classList.toggle('is-open');
+                document.body.classList.toggle('nav-open');
+                const isOpen = mainNav.classList.contains('is-open');
+                navToggle.setAttribute('aria-expanded', isOpen);
+            });
+        }
+        
+        // --- Close mobile nav on link click ---
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (mainNav.classList.contains('is-open')) {
+                    mainNav.classList.remove('is-open');
+                    document.body.classList.remove('nav-open');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                }
+            });
+        });
+
+        // --- Reveal on Scroll (IntersectionObserver) ---
+        const revealElements = document.querySelectorAll('.reveal');
+        const observerOptions = {
+          root: null,
+          rootMargin: '0px',
+          threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, observerOptions);
+
+        revealElements.forEach(el => observer.observe(el));
+
+        // --- Gemini Calm Feature ---
+        const generateBtn = document.getElementById('generate-thought-btn');
+        const thoughtResult = document.getElementById('thought-result');
+        const apiKey = 'AIzaSyB8aiaR73fLN1hB5yo6dG82OUGZIAsxhuc';
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+        function typeWriterEffect(element, text, callback) {
+          let i = 0;
+          element.innerHTML = '<p>"</p>'; // Inicia con una comilla de apertura
+          const p = element.querySelector('p');
+          const intervalId = setInterval(() => {
+            if (i < text.length) {
+              p.textContent += text.charAt(i);
+              i++;
+            } else {
+              p.textContent += '"'; // Cierra con una comilla
+              clearInterval(intervalId);
+              if (callback) callback();
+            }
+          }, 50); // Velocidad del tipeo en milisegundos
+        }
+
+        if (generateBtn && thoughtResult) {
+          generateBtn.addEventListener('click', async () => {
+            thoughtResult.innerHTML = '<div class="loader"></div>';
+            generateBtn.disabled = true;
+
+            const systemPrompt = "Actúa como un asistente de bienestar emocional. Tu tarea es generar frases cortas, de una sola oración, que inspiren calma, introspección y auto-compasión. No des consejos médicos ni terapéuticos. Usa un tono sereno y positivo. Responde únicamente con la frase generada, sin texto adicional como 'Claro, aquí tienes:'. El idioma es español argentino.";
+            const userQuery = "Genera una frase para encontrar un momento de calma.";
+            
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+            };
+
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) throw new Error(`Error de API: ${response.status}`);
+
+                const result = await response.json();
+                const candidate = result.candidates?.[0];
+                let text = "No se pudo generar un pensamiento. Intenta de nuevo más tarde.";
+                
+                if (candidate && candidate.content?.parts?.[0]?.text) {
+                    text = candidate.content.parts[0].text.trim();
+                }
+                
+                // Iniciar el efecto de tipeo con el texto recibido
+                typeWriterEffect(thoughtResult, text, () => {
+                    generateBtn.disabled = false; // Habilitar el botón al finalizar
+                });
+
+            } catch (error) {
+                console.error("Error al llamar a la API de Gemini:", error);
+                thoughtResult.innerHTML = `<p>Ocurrió un error. Por favor, intenta de nuevo.</p>`;
+                generateBtn.disabled = false;
+            }
+          });
+        }
+        
+        // --- Actualizar año del copyright ---
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+      });
+    </script>
+</body>
+</html>
+
